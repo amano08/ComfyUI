@@ -24,3 +24,15 @@ web_custom_versions/
 filtered-openapi.yaml
 uv.lock
 .comfy_environment
+
+# --- local generation work cleanup (2026-12-05) ---
+# IO dirs are symlinks to WorkDrive in this environment
+/input
+/output
+# generated media in batch work dirs (intermediates; finals live in the production tree)
+/r*/*.png
+/r*/*.gif
+/r*/*.mp4
+/r*/**/*.png
+/r*/**/*.gif
+/r*/**/*.mp4
